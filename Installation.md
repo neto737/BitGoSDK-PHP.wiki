@@ -1,5 +1,3 @@
-# Installation
-
 To install the SDK, you will need to be using [Composer](http://getcomposer.org/) in your project. If you aren't using Composer yet, it's really simple! Here's how to install composer and the BitGoSDK PHP.
 ```sh
 # Install Composer
